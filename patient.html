@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karton pacijenta</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <div class="brand">
+          <div class="brand__logo" aria-hidden="true">+</div>
+          <div class="brand__text">
+            <h1>Karton pacijenta</h1>
+            <p>Detalji i preporuke sistema</p>
+          </div>
+        </div>
+
+        <nav class="topbar__actions">
+          <a class="chip" href="./index.html">← Nazad na kartone</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <div class="panel__header">
+          <h2 id="patientName">Učitavanje...</h2>
+          <p id="patientSub" class="muted"></p>
+        </div>
+
+        <div class="detail-layout">
+          <aside class="card card--sticky">
+            <h3>Osnovni podaci</h3>
+            <dl class="dl" id="basicInfo"></dl>
+
+            <div class="divider"></div>
+
+            <h3>Preporuke sistema</h3>
+            <ul class="list" id="recommendations"></ul>
+            <p class="muted small" id="recommendationsNote"></p>
+          </aside>
+
+          <section class="card">
+            <div class="card__header">
+              <h3>Istorija bolesti</h3>
+              <p class="muted">Pregledi i zapažanja po stavkama.</p>
+            </div>
+
+            <div class="history" id="history"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="panel panel--danger" id="notFound" hidden>
+        <h2>Karton nije pronađen</h2>
+        <p>Proveri link ili se vrati na listu kartona.</p>
+        <a class="btn" href="./index.html">Nazad</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span>© <span id="year"></span> Teravio</span>
+        <span class="muted">Detalji kartona</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./patient.js"></script>
+  </body>
+</html>

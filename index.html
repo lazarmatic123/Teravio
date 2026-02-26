@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teravio — Kartoni pacijenata</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <div class="brand">
+          <div class="brand__logo" aria-hidden="true">+</div>
+          <div class="brand__text">
+            <h1>Teravio</h1>
+            <p>Kartoni pacijenata</p>
+          </div>
+        </div>
+
+        <nav class="topbar__actions">
+          <a class="chip" href="./index.html">Svi kartoni</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <div class="panel__header">
+          <h2>Pregled kartona</h2>
+          <p>Pretraži po imenu, JMBG-u, mestu rođenja ili doktoru.</p>
+        </div>
+
+        <div class="controls">
+          <div class="control">
+            <label for="q">Pretraga</label>
+            <input
+              id="q"
+              type="search"
+              placeholder="npr. Marko, 120398..., Beograd, Dr Ana..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="control">
+            <label for="doctor">Filter: doktor</label>
+            <select id="doctor">
+              <option value="">Svi doktori</option>
+            </select>
+          </div>
+
+          <div class="control control--small">
+            <label>&nbsp;</label>
+            <button id="reset" class="btn btn--ghost" type="button">
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <div class="meta" id="meta"></div>
+
+        <div class="grid" id="cards"></div>
+
+        <div class="empty" id="empty" hidden>
+          <h3>Nema rezultata</h3>
+          <p>Probaj drugačiju pretragu ili ukloni filtere.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span>© <span id="year"></span> Teravio</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
